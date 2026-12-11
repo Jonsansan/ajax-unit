@@ -21,7 +21,7 @@ xhr.onload = function () {
 	console.log(data);
 	console.log(data[0].address.city);
 	console.log(data[1].email);
-	console.log(`$data[4].firstname},${data[4].address.city});
-        console.log(`${data[4].firstname} ${data[4].lastName} 
+	console.log(`$data[4].firstname},${data[4].address.city}`);
+        console.log(`${data[4].firstname} ${data[4].lastName} ${data[4]}
 );
 }
